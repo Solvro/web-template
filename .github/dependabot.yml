@@ -4,5 +4,33 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    allow:
-      - dependency-name: "@solvro/config"
+    open-pull-requests-limit: 15
+    commit-message:
+      prefix: chore
+      include: scope
+
+    ignore:
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-major"
+
+    groups:
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+
+      next:
+        patterns:
+          - "next"
+          - "@next/*"
+          - "eslint-config-next"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 15
+    commit-message:
+      prefix: chore
+      include: scope
