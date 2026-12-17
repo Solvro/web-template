@@ -37,7 +37,7 @@
     "@solvro/config": "^2.3.4",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^25",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9",
     "eslint-config-next": "^16.2.6",
