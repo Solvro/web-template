@@ -13,7 +13,7 @@ export default function Home() {
         style={{ objectFit: "cover" }}
         width={400}
         height={400}
-        priority
+        preload
       />
       <h1 className="px-4 text-center font-sans text-xl text-white md:text-4xl">
         Twoja aplikacja NEXT.JS się odpala
